@@ -1,0 +1,19 @@
+{
+  "name": "filmease",
+  "version": "0.1.0",
+  "description": "Find a movie you can stream tonight on your own services, and manage your FilmEase watchlist, ratings, reviews, and watch history.",
+  "author": {
+    "name": "Filmease LLC",
+    "email": "info@filmease.net"
+  },
+  "homepage": "https://www.filmease.net",
+  "repository": "https://github.com/Filmease/filmease-grok-plugin",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "filmease",
+    "filmease movies",
+    "filmease watchlist"
+  ],
+  "logo": "assets/icon.png",
+  "skills": "./skills/"
+}

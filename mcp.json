@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "filmease": {
+      "type": "http",
+      "url": "https://mcp.filmease.net/mcp"
+    }
+  }
+}
