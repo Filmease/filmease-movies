@@ -27,13 +27,13 @@ https://mcp.filmease.net/mcp
 ## What is included
 
 - One skill, `filmease`, that explains when to use each FilmEase tool.
-- One remote MCP server over Streamable HTTP. Movie cards appear where the app supports interactive MCP cards; otherwise results are text.
+- One remote MCP server over Streamable HTTP. Results are text and links, shown in the app's own format.
 
 The package has no scripts, hooks, or local programs.
 
 ## Network, credentials, and data
 
-- The plugin connects to `mcp.filmease.net`. Sign-in and consent happen on `filmease.net`. Movie cards load posters from `image.tmdb.org`.
+- The plugin connects to `mcp.filmease.net`. Sign-in and consent happen on `filmease.net`.
 - Sign-in uses OAuth 2.1 with PKCE. Access tokens last 45 minutes and are refreshed. The plugin stores no credentials.
 - FilmEase receives the tool inputs needed for a request, not your full conversation by default. With your approval it can read or change your ratings, reviews, watchlist, watch history, taste, country, and streaming services.
 - The FilmEase service records connection and tool activity, such as tool name, timing, errors, and request summaries, to run and improve the service.

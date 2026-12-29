@@ -26,7 +26,7 @@ Never state streaming availability from memory. If FilmEase has no data, say so.
 
 ## Show the result
 
-Call `render_movies` once with the final films only. Use `detail` for one film, `recommendations` for up to five picks, or `watchlist`, `rated`, `seen`, `history` for a collection. For each film send only `movieId` and `why`: one short sentence on why it suits this request, based on what FilmEase returned. Add the result's `searchId`, and `region` or `services` only if the user named ones other than their saved setup. FilmEase fills in posters, facts, streaming, and saved state, so do not copy them; copying makes the user wait. If cards are not shown, give the same facts as short text with FilmEase links.
+Answer in the chat, in the format that suits it. For each film give the title and year, one short reason it suits this request, where it is streaming, and its FilmEase link. Keep to five picks or fewer. Write from the result you already have; do not look films up again or show a second copy of the list.
 
 ## Changes to the account
 
