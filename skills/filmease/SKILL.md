@@ -26,7 +26,7 @@ Never state streaming availability from memory. If FilmEase has no data, say so.
 
 ## Show the result
 
-Call `render_movies` once with the final films only. Use `detail` for one film, `recommendations` for up to five picks, or `watchlist`, `rated`, `seen`, `history` for a collection. Pass each film's fields and `attributionToken` through unchanged, and do not fill in missing fields. If cards are not shown, give the same facts as short text with FilmEase links.
+Call `render_movies` once with the final films only. Use `detail` for one film, `recommendations` for up to five picks, or `watchlist`, `rated`, `seen`, `history` for a collection. For each film send only `movieId` and `why`: one short sentence on why it suits this request, based on what FilmEase returned. Add the result's `searchId`, and `region` or `services` only if the user named ones other than their saved setup. FilmEase fills in posters, facts, streaming, and saved state, so do not copy them; copying makes the user wait. If cards are not shown, give the same facts as short text with FilmEase links.
 
 ## Changes to the account
 
