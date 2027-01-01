@@ -1,6 +1,6 @@
 # FilmEase for Grok
 
-Find a movie you can stream tonight, using your country, streaming services, and taste. Save films to your watchlist, rate them, write private reviews, and keep a watch history.
+Find a movie or TV show you can stream tonight, using your country, streaming services, and taste. Save them to your watchlist, rate them, write private reviews, and keep a watch history.
 
 Published by Filmease LLC. Works with Grok Bot, Grok Build, and Cursor. Requires a FilmEase account, which you can create while connecting.
 
@@ -19,9 +19,11 @@ https://mcp.filmease.net/mcp
 ## Try it
 
 - "Find five uplifting movies under two hours that I can stream tonight."
+- "Recommend a funny TV show with short episodes, like Frasier."
 - "Is Perfect Days streaming on my services?"
 - "Show my FilmEase watchlist."
 - "Add After Yang to my watchlist."
+- "Import my Letterboxd ratings." (attach or paste the list)
 - "I watched Arrival last night and would give it a 9."
 
 ## What is included
@@ -44,7 +46,7 @@ The package has no scripts, hooks, or local programs.
 ## Troubleshooting
 
 - **Needs auth or Disconnected:** open the app under Connect apps and authenticate again.
-- **Wrong streaming result:** send the movie, country, and service to info@filmease.net.
+- **Wrong streaming result:** send the title, country, and service to info@filmease.net.
 
 ## License
 

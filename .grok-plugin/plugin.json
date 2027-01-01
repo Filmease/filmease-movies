@@ -1,7 +1,7 @@
 {
   "name": "filmease",
-  "version": "0.1.0",
-  "description": "Find a movie you can stream tonight on your own services, and manage your FilmEase watchlist, ratings, reviews, and watch history.",
+  "version": "0.2.0",
+  "description": "Find a movie or TV show you can stream tonight on your own services, and manage your FilmEase watchlist, ratings, reviews, and watch history.",
   "author": {
     "name": "Filmease LLC",
     "email": "info@filmease.net"
